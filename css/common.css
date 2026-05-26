@@ -1,0 +1,41 @@
+/* ============================================================
+   common.css — 전체 페이지 공통 기본값
+   ------------------------------------------------------------
+   목적:
+   1) 메인/서브 페이지의 브라우저 기본 여백 차이를 제거
+   2) header.html을 어느 페이지에서 불러와도 같은 위치/높이로 보이게 통일
+   3) 1280 최소 / 1920 최대 레이아웃 정책의 기본 바탕을 제공
+   ============================================================ */
+
+/* 모든 요소의 기본 박스 계산/여백을 통일합니다. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 페이지 공통 기본값입니다. body 기본 margin 8px 때문에 헤더가 어긋나는 문제를 막습니다. */
+html,
+body {
+  min-width: 1280px;
+  margin: 0;
+  padding: 0;
+  font-family: 'Pretendard', -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  background: #f4f6fb;
+  color: #1a1e2e;
+  font-size: 13px;
+}
+
+/* 페이지마다 링크/버튼 기본 스타일이 다르게 보이는 것을 방지합니다. */
+a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
